@@ -1,7 +1,7 @@
 {
   "name": "schedulo",
   "private": true,
-  "packageManager": "pnpm@8.15.9",
+  "packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369",
   "scripts": {
     "dx:next": "next dev",
     "dx": "run-p dx:* --print-label",
@@ -67,5 +67,12 @@
   "publishConfig": {
     "access": "restricted"
   },
-  "version": "11.8.1"
+  "version": "11.8.1",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.15.0",
+      "onFail": "download"
+    }
+  }
 }
