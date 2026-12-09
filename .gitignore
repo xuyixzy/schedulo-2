@@ -41,3 +41,7 @@ yarn-error.log*
 
 /.vscode
 /data
+
+#WebStorm Project Files
+.idea/
+*.iml
