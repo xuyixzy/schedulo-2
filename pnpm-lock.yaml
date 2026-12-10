@@ -213,16 +213,16 @@ importers:
         specifier: ^5.80.3
         version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
       '@trpc/client':
-        specifier: npm:@trpc/client
+        specifier: ^11.36.8
         version: 11.36.8(@trpc/server@11.36.8(next@15.5.29(@babel/core@7.29.17(supports-color@7.2.0))(@types/node@22.20.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3))(typescript@5.9.3)
       '@trpc/next':
-        specifier: npm:@trpc/next
+        specifier: ^11.36.8
         version: 11.36.8(b3fc05c8f6e23ae8befe7e1979eeff15)
       '@trpc/react-query':
-        specifier: npm:@trpc/react-query
+        specifier: ^11.36.8
         version: 11.36.8(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.8(@trpc/server@11.36.8(next@15.5.29(@babel/core@7.29.17(supports-color@7.2.0))(@types/node@22.20.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.36.8(next@15.5.29(@babel/core@7.29.17(supports-color@7.2.0))(@types/node@22.20.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3))(react@19.3.1)(typescript@5.9.3)
       '@trpc/server':
-        specifier: npm:@trpc/server
+        specifier: ^11.36.8
         version: 11.36.8(next@15.5.29(@babel/core@7.29.17(supports-color@7.2.0))(@types/node@22.20.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3)
       bcryptjs:
         specifier: ^3.0.3
