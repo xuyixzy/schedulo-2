@@ -1,4 +1,4 @@
-# Schedulo
+# Schedulo 
 
 - Self-hosted alternative to existing meeting scheduler tools, such as Doodle.
 - Allows organisers to propose slots for a meeting.
@@ -7,11 +7,19 @@
 - One admin account with preset default password.
 - Simple admin interface for managing organiser accounts.
 
+Schedulo continues [Schedulo](https://github.com/IAWeb-2025-G3/Schedulo), built by IAweb 2025 Group 3 at TU Graz.
+
+## Tech Stack
+
+- **Frontend:** Next.js 16 (Pages Router), React 19, Mantine 9, Tailwind CSS 4
+- **Backend:** tRPC 11 on Node.js 26
+- **Storage:** JSON files on disk (see [Data Storage](#data-storage))
+- **Tooling:** pnpm 12, TypeScript, ESLint 10, Prettier, Docker
 
 ## Prerequisites
 
-- **Node.js** 20 or higher
-- **pnpm** 8.15.9 or higher
+- **Node.js 26.15.0**: pinned in `package.json` (`devEngines`). If your installed Node version is different, pnpm downloads 26.15.0 automatically when you run a pnpm command.
+- **pnpm 12.28.0**: pinned in `package.json` (`packageManager`). Install any recent pnpm globally and it switches to the pinned version inside this project:
 
 If you don't have pnpm installed:
 ```bash
