@@ -23,7 +23,7 @@ import { TimeSlot, Poll, VoteValue } from '~/server/routers/schemas';
 
 type Props = {
   slot: TimeSlot;
-  form: UseFormReturnType<Poll, (values: Poll) => Poll>;
+  form: UseFormReturnType<Poll>;
   data: Poll;
 };
 

@@ -8,7 +8,7 @@ import { Poll } from '~/server/routers/schemas';
 
 dayjs.extend(customParseFormat);
 type Props = {
-  form: UseFormReturnType<Poll, (values: Poll) => Poll>;
+  form: UseFormReturnType<Poll>;
 };
 
 export const CalendarCardPoll = ({ form }: Props) => {

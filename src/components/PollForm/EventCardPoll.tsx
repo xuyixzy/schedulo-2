@@ -3,7 +3,7 @@ import { UseFormReturnType } from '@mantine/form';
 import { Poll } from '~/server/routers/schemas';
 
 type Props = {
-  form: UseFormReturnType<Poll, (values: Poll) => Poll>;
+  form: UseFormReturnType<Poll>;
 };
 
 export const EventCardPoll = ({ form }: Props) => {
