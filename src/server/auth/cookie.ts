@@ -1,4 +1,4 @@
-import { serialize } from 'cookie';
+import { stringifySetCookie } from 'cookie';
 import { env } from '~/server/env';
 
 type CookieName = 'admin_session' | 'organizer_session';
@@ -10,7 +10,9 @@ export function makeAuthCookie(
   value: string,
   maxAgeSeconds: number,
 ) {
-  return serialize(name, value, {
+  return stringifySetCookie({
+    name,
+    value,
     httpOnly: true,
     secure: isProd,
     sameSite: 'lax',

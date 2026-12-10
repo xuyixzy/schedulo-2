@@ -36,12 +36,12 @@
     "@trpc/server": "^11.36.8",
     "bcryptjs": "^3.0.3",
     "clsx": "^2.0.0",
-    "cookie": "^1.1.1",
+    "cookie": "^2.0.2",
     "dayjs": "^1.11.19",
     "next": "^16.5.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "superjson": "^1.12.4",
+    "superjson": "^2.2.7",
     "zod": "^4.2.1"
   },
   "devDependencies": {
