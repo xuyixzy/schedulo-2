@@ -8,7 +8,7 @@ import {
 const PW_COOKIE = 'admin_session';
 const ORG_COOKIE = 'organizer_session';
 
-export async function middleware(req: NextRequest) {
+export async function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
   if (
