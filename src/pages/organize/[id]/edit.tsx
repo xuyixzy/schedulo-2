@@ -58,7 +58,6 @@ const Page: NextPageWithLayout = () => {
         comment: poll.comment,
       });
     }
-    // eslint-disable-next-line react-hooks/react-compiler
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [poll]);
 

@@ -8,7 +8,6 @@ import { notifications } from '@mantine/notifications';
 import { IconArrowLeft, IconSend } from '@tabler/icons-react';
 import { useRouter } from 'next/router';
 import dayjs from 'dayjs';
-import { useState, useEffect } from 'react';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 import { Poll } from '~/server/routers/schemas';
 
@@ -29,22 +28,11 @@ const Page: NextPageWithLayout = () => {
 
   const router = useRouter();
 
-  const [invalidSlots, setInvalidSlots] = useState(false);
-
-  useEffect(() => {
-    let invalid = false;
-    setInvalidSlots(false);
-    for (const date of form.values.dates) {
-      if (
-        dayjs(date.startTime, 'HH:mm').isAfter(dayjs(date.endTime, 'HH:mm')) ||
-        dayjs(date.startTime, 'HH:mm').isSame(dayjs(date.endTime, 'HH:mm'))
-      ) {
-        invalid = true;
-        break;
-      }
-    }
-    setInvalidSlots(invalid);
-  }, [form.values.dates]);
+  // A slot is invalid when it does not end after it starts
+  const invalidSlots = form.values.dates.some(
+    (date) =>
+      !dayjs(date.startTime, 'HH:mm').isBefore(dayjs(date.endTime, 'HH:mm')),
+  );
   const storePoll = trpc.poll.storePoll.useMutation({
     onSuccess: (data) => {
       router.push(`/organize/${data}/results`);
