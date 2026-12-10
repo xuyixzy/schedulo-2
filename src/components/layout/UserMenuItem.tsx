@@ -13,7 +13,7 @@ export const UserMenuItem = ({ currentUser }: Props) => {
     <>
       {currentUser.isAdmin && (
         <Menu.Label className="flex gap-2 items-start" c="yellow">
-          <IconUserStar size={16} className="flex-shrink-0 mt-0.5" />
+          <IconUserStar size={16} className="shrink-0 mt-0.5" />
           <div className="flex flex-col gap-0.5">
             <span>Admin</span>
           </div>
@@ -21,11 +21,11 @@ export const UserMenuItem = ({ currentUser }: Props) => {
       )}
       {currentUser.username !== 'Admin' && (
         <Menu.Label className="flex gap-2 items-start">
-          <IconUser size={16} className="flex-shrink-0 mt-0.5" />
+          <IconUser size={16} className="shrink-0 mt-0.5" />
           <div className="flex flex-col gap-0.5">
             <>
               <span>Organizer:</span>
-              <span className="break-words">{currentUser.username}</span>
+              <span className="wrap-break-word">{currentUser.username}</span>
             </>
           </div>
         </Menu.Label>

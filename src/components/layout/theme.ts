@@ -21,7 +21,7 @@ export const defaultTheme = createTheme({
   components: {
     Badge: {
       classNames: {
-        root: '!capitalize',
+        root: 'capitalize!',
       },
       defaultProps: {
         radius: 'md',

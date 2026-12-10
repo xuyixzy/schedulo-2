@@ -124,11 +124,11 @@ export const CalendarCardPoll = ({ form }: Props) => {
                 <Card
                   withBorder
                   key={timeSlots.date}
-                  className="flex gap-2 items-start flex-nowrap !flex-row !p-3"
+                  className="flex gap-2 items-start flex-nowrap flex-row! p-3!"
                 >
                   <Card
                     withBorder
-                    className="flex flex-col items-center !py-0 !px-2"
+                    className="flex flex-col items-center py-0! px-2!"
                   >
                     <Text>{dayjs(timeSlots.date).format('MMM')}</Text>
                     <Title order={3}>

@@ -171,14 +171,14 @@ export const TimeSlotCard = ({ slot, form, data }: Props) => {
 
   return (
     <div className="flex gap-2 items-center">
-      <Card withBorder className="!py-1">
+      <Card withBorder className="py-1!">
         <Text>{slot.startTime}</Text>
       </Card>
       -
-      <Card withBorder className="!py-1">
+      <Card withBorder className="py-1!">
         <Text>{slot.endTime}</Text>
       </Card>
-      <Card withBorder className="flex !flex-row gap-1 items-center !p-0">
+      <Card withBorder className="flex flex-row! gap-1 items-center p-0!">
         <Tooltip {...tooltipProps} label="Yes" color="green">
           <ActionIcon
             size="input-xs"

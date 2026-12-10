@@ -39,7 +39,7 @@ export const ShareButton = ({
     <>
       <ActionIcon
         disabled={disabled}
-        className="sm:!hidden"
+        className="sm:hidden!"
         size="lg"
         onClick={handleShare}
         title="Go back"
@@ -50,7 +50,7 @@ export const ShareButton = ({
         disabled={disabled}
         leftSection={<IconShare size={16} />}
         onClick={handleShare}
-        className="!hidden sm:!block"
+        className="hidden! sm:block!"
       >
         Share
       </Button>

@@ -19,7 +19,7 @@ export const VoteBadge = ({
       <Badge
         color="green"
         leftSection={<IconCheck size={14} />}
-        className="!normal-case"
+        className="normal-case!"
         size="lg"
         variant="light"
       >
@@ -31,7 +31,7 @@ export const VoteBadge = ({
       <Badge
         color="red"
         leftSection={<IconX size={14} />}
-        className="!normal-case"
+        className="normal-case!"
         size="lg"
         variant="light"
       >
@@ -43,7 +43,7 @@ export const VoteBadge = ({
       <Badge
         color="yellow"
         leftSection={<IconQuestionMark size={14} />}
-        className="!normal-case"
+        className="normal-case!"
         size="lg"
         variant="light"
       >

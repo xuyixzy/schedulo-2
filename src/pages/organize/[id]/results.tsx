@@ -481,7 +481,7 @@ const Page: NextPageWithLayout = () => {
               <ActionIcon
                 disabled={!poll.active}
                 variant="outline"
-                className="sm:!hidden"
+                className="sm:hidden!"
                 size="lg"
                 onClick={poll.closedAt === undefined ? closePoll : reopenPoll}
                 title={
@@ -500,7 +500,7 @@ const Page: NextPageWithLayout = () => {
                 )}
               </ActionIcon>
               <Button
-                className="!hidden sm:!block"
+                className="hidden! sm:block!"
                 variant="outline"
                 onClick={poll.closedAt === undefined ? closePoll : reopenPoll}
                 leftSection={
